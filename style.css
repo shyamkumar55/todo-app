@@ -1,0 +1,26 @@
+body {
+    background: #f5f5f5;
+    font-family: Arial;
+}
+
+.container {
+    width: 300px;
+    margin: 50px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+ul li {
+    padding: 8px;
+    background: #eee;
+    margin-top: 8px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+}
+
+button {
+    margin-left: 5px;
+}
